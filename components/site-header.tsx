@@ -5,9 +5,9 @@ import { Menu, MessageCircle, X } from 'lucide-react'
 import { WHATSAPP_CHECKUP } from '@/lib/links'
 
 const navLinks = [
-  { label: 'The 4 Steps', href: '#steps' },
-  { label: 'How We Work', href: '#work' },
-  { label: 'About', href: '#about' },
+  { label: 'The 4 Steps', href: '/#steps' },
+  { label: 'How We Work', href: '/#work' },
+  { label: 'About', href: '/#about' },
 ]
 
 export function SiteHeader() {
@@ -38,9 +38,9 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-line/80 bg-paper/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-5 sm:h-[72px] sm:gap-6 sm:px-8">
         <a
-          href="#top"
+          href="/"
           className="flex min-w-0 flex-col gap-1 sm:flex-row sm:items-center sm:gap-4"
-          aria-label="Outlast, by Olajide Igbalaye. Back to top."
+          aria-label="Outlast, by Olajide Igbalaye. Back to the homepage."
           onClick={() => setOpen(false)}
         >
           <span className="font-serif text-[1.3rem] font-medium uppercase leading-none tracking-[0.2em] text-ink sm:text-[1.35rem]">

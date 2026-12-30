@@ -6,7 +6,7 @@ export function SiteFooter() {
     <footer className="bg-ink text-paper">
       <div className="mx-auto max-w-6xl px-5 pb-10 pt-8 sm:px-8 sm:pt-10">
         <div className="flex flex-col gap-6 border-t border-paper/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <a href="#top" className="flex items-baseline gap-3">
+          <a href="/" className="flex items-baseline gap-3">
             <span className="font-serif text-lg font-medium uppercase leading-none tracking-[0.2em] text-paper">
               Outlast
             </span>
