@@ -29,10 +29,10 @@ export function AboutSection() {
         </div>
 
         <div className="lg:col-span-5">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-paper/10 sm:aspect-[16/10] lg:aspect-[4/5]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-paper/10 sm:aspect-[16/10]">
             <Image
-              src="/images/quiet-room.webp"
-              alt="A quiet room corner with a wooden chair beside a sunlit window, a folded cream blanket on the seat, and a ceramic cup on the sill."
+              src="/headshot.png"
+              alt="Headshot portrait of Olajide Igbalaye."
               fill
               sizes="(min-width: 1024px) 440px, (min-width: 640px) 512px, 100vw"
               className="object-cover"
