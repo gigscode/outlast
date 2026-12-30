@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og'
 
-export const alt = 'Outlast by Olajide Igbalaye. Think clearly when life and work get loud.'
+export const alt =
+  'Outlast by Olajide Igbalaye. Think clearly when life, work, or relationships test your footing.'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -46,10 +47,10 @@ export default function OpengraphImage() {
               maxWidth: 940,
             }}
           >
-            Think clearly when life and work get loud.
+            Think clearly when life, work, or relationships test your footing.
           </div>
           <div style={{ fontSize: 24, color: '#57534e', letterSpacing: 3, textTransform: 'uppercase' }}>
-            A four-step guide for loud seasons
+            A four-step guide for heavy, empty, and loud seasons
           </div>
         </div>
       </div>

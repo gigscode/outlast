@@ -14,13 +14,14 @@ export function HeartSection() {
           It is easy for people on the outside to tell you not to quit.
         </p>
         <p>
-          When you are carrying cash fear, public pressure, private stress, or months of effort
-          with no clear return, louder motivation does not help.
+          When you are walking through a loud crisis, a quiet fiery trial, an empty season with
+          no visible fruit, or unpalatable strain in your career, marriage, or relationships,
+          louder motivation does not help.
         </p>
         <p>
-          Inspired by the rhythm in Acts 20:1, Outlast helps you pause without quitting on what
-          matters, gather your real facts and trusted people, quiet the noise, and move forward
-          again.
+          Inspired by the rhythm in Acts 20:1, Outlast helps you pause without abandoning what
+          matters, separate real facts from panic, gather trusted people around you, and move
+          forward again.
         </p>
       </div>
     </section>

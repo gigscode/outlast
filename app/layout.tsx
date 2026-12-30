@@ -16,9 +16,9 @@ const newsreader = Newsreader({
   display: 'swap',
 })
 
-const title = 'Outlast · Think clearly when life and work get loud'
+const title = 'Outlast · Think clearly through loud, empty, and heavy seasons'
 const description =
-  'Outlast is a calm, practical four-step coaching framework by Olajide Igbalaye for founders, leaders, and private clients navigating heavy seasons: Anchor, Threat Check, Quiet the Room, Next Move.'
+  'Outlast is a calm, practical four-step coaching framework by Olajide Igbalaye for founders, leaders, and private clients navigating loud, empty, and heavy seasons: Anchor, Threat Check, Quiet the Room, Next Move.'
 
 export const metadata: Metadata = {
   title,
