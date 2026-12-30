@@ -7,7 +7,7 @@ export function AboutSection() {
         <div className="lg:col-span-7">
           <p className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.2em] text-moss-light sm:text-xs">
             <span className="h-px w-6 bg-moss-light/60 sm:w-8" aria-hidden="true" />
-            About Oladunjoye / Olajide Igbalaye
+            About Olajide Igbalaye
           </p>
 
           <h2 className="mt-6 max-w-2xl text-balance font-serif text-[2rem] leading-[1.14] tracking-[-0.015em] text-paper sm:text-4xl lg:text-[2.8rem]">
