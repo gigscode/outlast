@@ -19,9 +19,8 @@ export function HeartSection() {
           louder motivation does not help.
         </p>
         <p>
-          Inspired by the rhythm in Acts 20:1, Outlast helps you pause without abandoning what
-          matters, separate real facts from panic, gather trusted people around you, and move
-          forward again.
+          Outlast helps you pause without abandoning what matters, separate real facts from
+          panic, gather trusted people around you, and move forward again.
         </p>
       </div>
     </section>
