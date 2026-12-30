@@ -15,6 +15,18 @@ export function SiteFooter() {
 
           <nav className="flex items-center gap-6" aria-label="Elsewhere">
             <a
+              href="/privacy"
+              className="text-sm text-paper/70 transition-colors hover:text-paper focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss-light focus-visible:ring-offset-4 focus-visible:ring-offset-ink"
+            >
+              Privacy
+            </a>
+            <a
+              href="/terms"
+              className="text-sm text-paper/70 transition-colors hover:text-paper focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss-light focus-visible:ring-offset-4 focus-visible:ring-offset-ink"
+            >
+              Terms
+            </a>
+            <a
               href={LINKEDIN_URL}
               target="_blank"
               rel="noopener noreferrer"

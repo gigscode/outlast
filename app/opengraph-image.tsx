@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 
 export const alt =
-  'Outlast by Olajide Igbalaye. Think clearly when life, work, or relationships test your footing.'
+  'Outlast by Olajide Igbalaye. Clear thinking when life, work, or relationships test your footing.'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -47,7 +47,7 @@ export default function OpengraphImage() {
               maxWidth: 940,
             }}
           >
-            Think clearly when life, work, or relationships test your footing.
+            Clear thinking when life, work, or relationships test your footing.
           </div>
           <div style={{ fontSize: 24, color: '#57534e', letterSpacing: 3, textTransform: 'uppercase' }}>
             A four-step guide for heavy, empty, and loud seasons

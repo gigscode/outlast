@@ -5,7 +5,7 @@ const outcomes = [
   'One written Anchor statement that still holds up in a bad month.',
   'A clear 30-day plan for the one scary threat you had been avoiding.',
   'Two simple playbooks: one for public criticism, one for private stress.',
-  'One small 24-hour action completed, plus a steady 90-day habit plan.',
+  'One small 24-hour action taken at your own pace, plus a steady 90-day habit rhythm.',
 ]
 
 export function OutcomesSection() {

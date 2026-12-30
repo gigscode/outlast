@@ -16,11 +16,14 @@ const newsreader = Newsreader({
   display: 'swap',
 })
 
-const title = 'Outlast · Think clearly through loud, empty, and heavy seasons'
+const SITE_URL = 'https://outlastu.vercel.app'
+
+const title = 'Outlast · Clear thinking through loud, empty, and heavy seasons'
 const description =
   'Outlast is a calm, practical four-step coaching framework by Olajide Igbalaye for founders, leaders, and private clients navigating loud, empty, and heavy seasons: Anchor, Threat Check, Quiet the Room, Next Move.'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title,
   description,
   keywords: [

@@ -69,8 +69,8 @@ export function SiteHeader() {
             rel="noopener noreferrer"
             className="inline-flex h-9 items-center justify-center rounded-full bg-ink px-3.5 text-[13px] font-medium text-paper transition-colors hover:bg-moss focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-paper sm:h-10 sm:px-5 sm:text-sm"
           >
-            <span className="sm:hidden">Book a call</span>
-            <span className="hidden sm:inline">Book a Checkup Call</span>
+            <span className="sm:hidden">Ask about a call</span>
+            <span className="hidden sm:inline">Ask about a Checkup Call</span>
           </a>
 
           <button
@@ -111,7 +111,7 @@ export function SiteHeader() {
             className="mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-ink px-5 py-3.5 text-sm font-medium text-paper transition-colors hover:bg-moss"
           >
             <MessageCircle className="size-[18px]" aria-hidden="true" />
-            Book a Checkup Call
+            Ask about a Checkup Call
           </a>
         </div>
       )}

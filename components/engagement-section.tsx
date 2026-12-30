@@ -20,8 +20,8 @@ export function EngagementSection() {
           </p>
           <p className="mt-5 text-base leading-[1.7] text-ink-soft">
             We look calmly at what is really going wrong, separate facts from panic, and map out
-            your immediate next move. If you decide to join the 6-week sprint within 7 days, your
-            full checkup fee counts toward it.
+            your immediate next move. It is also a relaxed way to see whether the 6-week sprint
+            feels like a good fit for you.
           </p>
 
           <div className="mt-8 md:mt-auto md:pt-10">
@@ -32,7 +32,7 @@ export function EngagementSection() {
               className={ctaClassName}
             >
               <MessageCircle className="size-[18px] shrink-0" aria-hidden="true" />
-              Book a Checkup Call on WhatsApp
+              Ask about a Checkup Call
             </a>
           </div>
         </article>
@@ -45,9 +45,9 @@ export function EngagementSection() {
             Deep, steady support over six weeks
           </p>
           <p className="mt-5 text-base leading-[1.7] text-ink-soft">
-            Weekly private 1-on-1 calls plus reasonable daytime message check-ins (not 24/7 on
-            call) as we build your Anchor statement, 30-day threat plan, and 90-day habit rhythm.
-            Paid 60% at the start and 40% in Week 3.
+            Weekly private 1-on-1 calls plus daytime message check-ins that respect both of our
+            rhythms, as we build your Anchor statement, 30-day threat plan, and 90-day habit
+            rhythm.
           </p>
 
           <div className="mt-8 md:mt-auto md:pt-10">
@@ -67,10 +67,10 @@ export function EngagementSection() {
       <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-line bg-surface/70 px-5 py-5 sm:mt-6 sm:gap-4 sm:px-7">
         <Info className="mt-0.5 size-[18px] shrink-0 text-moss" aria-hidden="true" />
         <p className="text-sm leading-[1.7] text-ink-soft sm:text-[15px]">
-          <strong className="font-semibold text-ink">A clear boundary:</strong> Outlast is
-          practical guidance and coaching, not medical, mental health, or legal care. When someone
-          faces a legal, safety, or health emergency, they still need the right licensed
-          professional.
+          <strong className="font-semibold text-ink">A gentle note:</strong> Outlast is
+          practical guidance and coaching, not medical, mental health, or legal care. If something
+          is ever a legal, safety, or health emergency, a licensed professional is the right
+          person to turn to, and I will always point you there.
         </p>
       </div>
     </section>

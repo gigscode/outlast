@@ -12,7 +12,7 @@ export function Hero() {
           </p>
 
           <h1 className="mt-6 max-w-[19ch] animate-in text-balance font-serif text-[2.6rem] leading-[1.05] tracking-[-0.02em] text-ink duration-700 delay-100 fill-mode-both fade-in slide-in-from-bottom-2 ease-out sm:mt-7 sm:text-[3.4rem] sm:leading-[1.03] lg:text-[4.25rem]">
-            Think clearly when life, work, or relationships{' '}
+            Clear thinking when life, work, or relationships{' '}
             <em className="font-normal italic">test your footing.</em>
           </h1>
 
@@ -39,7 +39,7 @@ export function Hero() {
               href="#steps"
               className="group inline-flex items-center justify-center gap-2 text-[15px] font-medium text-ink underline decoration-line underline-offset-[6px] transition-colors hover:text-moss hover:decoration-moss/40 sm:justify-start"
             >
-              Read how the four steps work
+              How the four steps work
               <ArrowDown
                 className="size-4 shrink-0 transition-transform duration-200 group-hover:translate-y-0.5"
                 aria-hidden="true"

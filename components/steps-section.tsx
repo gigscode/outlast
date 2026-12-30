@@ -4,26 +4,26 @@ const steps = [
   {
     number: '01',
     title: 'Anchor',
-    subtitle: 'Do not tie your worth to the numbers',
-    body: 'Written before a crisis when possible. You put on paper who you are and what stays true about your work even in a terrible month, so a slow season does not make you question your value.',
+    subtitle: 'Your worth is not tied to the numbers',
+    body: 'Written before a crisis when possible, an Anchor statement puts on paper who you are and what stays true about your work even in a terrible month, so a slow season never has to make you question your value.',
   },
   {
     number: '02',
     title: 'Threat Check',
-    subtitle: 'Face the thing you are dodging',
-    body: 'List the three things scaring you most, pick the one you hate looking at, and write down roughly what it could cost, what you will do in the next 30 days, and what stays safe.',
+    subtitle: 'The thing you have been avoiding, gently named',
+    body: 'When you feel able, you can name the three things scaring you most, sit gently with the hardest one, and get clearer on roughly what it could cost, what the next 30 days could hold, and what stays safe.',
   },
   {
     number: '03',
     title: 'Quiet the Room',
     subtitle: 'Public noise and private storms',
-    body: 'First, check real facts: actual messages, refunds, or records instead of guessing. For public noise, step back for a set number of days, mute the apps, and draft angry replies in a private notes app without sending them. For private storms like cash fear, marriage strain, or burnout, put simple walls around your phone and schedule and bring in one trusted person.',
+    body: 'Separate facts from fear\'s story: look at actual numbers, messages, and records instead of guessing. Write down what is actually true today, and separate it from the exaggerated "always" or "never" stories panic writes when you are tired. For public noise, you can give yourself a few quieter days with the apps, and let angry replies land somewhere private first, sent only if they still need sending. For private storms like cash fear, marriage strain, or burnout, protect your rest with whatever small boundaries fit your week, and let one trusted person walk with you instead of carrying it alone.',
   },
   {
     number: '04',
     title: 'Next Move',
-    subtitle: 'Get moving again',
-    body: 'Once the loudest noise settles, check in with the people who matter most, calm your team or partner, and finish one small task within 24 hours that nobody can block or delay.',
+    subtitle: 'Moving again, gently',
+    body: 'Once the loudest noise settles, you can check in with the people who matter most, steady your team or partner, and choose one small task you can finish within 24 hours that nobody can block or delay.',
   },
 ]
 

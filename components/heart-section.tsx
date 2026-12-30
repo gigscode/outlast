@@ -6,7 +6,7 @@ export function HeartSection() {
       <ChapterHeader index="01" label="The Heart of Outlast" variant="eyebrow" />
 
       <h2 className="mt-5 max-w-4xl text-balance font-serif text-[2.15rem] leading-[1.1] tracking-[-0.02em] text-ink sm:mt-7 sm:text-5xl lg:text-[3.5rem]">
-        Rest if you need to. Then take the next clear step.
+        Rest if you need to. When you are ready, the next clear step will be here.
       </h2>
 
       <div className="mt-8 max-w-[40rem] space-y-5 text-[17px] leading-[1.7] text-ink-soft sm:mt-10 sm:text-lg sm:leading-[1.75]">
@@ -20,7 +20,7 @@ export function HeartSection() {
         </p>
         <p>
           Outlast helps you pause without abandoning what matters, separate real facts from
-          panic, gather trusted people around you, and move forward again.
+          panic, gather trusted people around you, and move forward again when you are ready.
         </p>
       </div>
     </section>

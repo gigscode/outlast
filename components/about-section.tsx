@@ -20,7 +20,7 @@ export function AboutSection() {
             I am Olajide Igbalaye. Over 15 years of building more than 100 tech products taught me
             how to spot what is broken under pressure and fix it step by step. Over ten years as a
             pastor, counselor, and life coach taught me how to sit with people through shame,
-            stress, bad habits, and heavy seasons without rushing them.
+            stress, painful patterns, and heavy seasons without rushing them.
           </p>
 
           <p className="mt-5 font-serif text-xl italic text-paper sm:text-2xl">
