@@ -6,8 +6,9 @@ import { WHATSAPP_CHECKUP } from '@/lib/links'
 
 const navLinks = [
   { label: 'The 4 Steps', href: '/#steps' },
-  { label: 'How We Work', href: '/#work' },
+  { label: 'Services', href: '/#services' },
   { label: 'About', href: '/#about' },
+  { label: 'Enquire', href: '/enquire' },
 ]
 
 export function SiteHeader() {

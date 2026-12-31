@@ -3,6 +3,7 @@ import { EngagementSection } from '@/components/engagement-section'
 import { HeartSection } from '@/components/heart-section'
 import { Hero } from '@/components/hero'
 import { OutcomesSection } from '@/components/outcomes-section'
+import { ServicesSection } from '@/components/services-section'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { StepsSection } from '@/components/steps-section'
@@ -72,6 +73,7 @@ export default function Page() {
         <HeartSection />
         <StepsSection />
         <OutcomesSection />
+        <ServicesSection />
         <EngagementSection />
         <AboutSection />
       </main>
