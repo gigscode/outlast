@@ -4,21 +4,21 @@ import { PRICING } from '@/lib/pricing/config'
 
 const checkupDeliverables = [
   'Private 90-minute coaching conversation',
-  'Three major pressure points identified',
-  'Initial Anchor statement drafted',
-  'One difficult threat mapped out',
-  'Practical boundary or containment recommendation',
-  'Written one-page session summary',
-  'One clear action to take within 24 hours',
+  'Clarity on what is actually weighing on you most',
+  'An initial Anchor statement — who you are outside of this season',
+  'One difficult threat named and mapped honestly',
+  'A practical recommendation for protecting your energy and peace',
+  'A written one-page summary of the session',
+  'One clear action you can take within 24 hours',
 ]
 
 const sprintWeeks = [
-  { week: 1, title: 'Anchor', desc: 'Establish your Anchor statement. Understand identity, values and what is actually happening.' },
-  { week: 2, title: 'Threat Check', desc: 'Name the difficult issue. Separate real threats from assumptions. Create a practical Threat Plan.' },
-  { week: 3, title: 'Quiet the Room — Part 1', desc: 'Separate facts from fear. Assess what is known, unknown and within your control.' },
-  { week: 4, title: 'Quiet the Room — Part 2', desc: 'Develop your Public Quiet Plan. Establish clear communication and appropriate boundaries.' },
-  { week: 5, title: 'Private Boundaries', desc: 'Develop your Private Boundary Plan. Address relationships and private pressures that need attention.' },
-  { week: 6, title: 'Next Move', desc: 'Establish one practical 24-hour action. Build a 90-day habit and progress plan.' },
+  { week: 1, title: 'Anchor', desc: 'Build your Anchor statement. Understand who you are, what you value, and what is actually happening beneath the noise.' },
+  { week: 2, title: 'Threat Check', desc: 'Name the difficult thing honestly. Separate real threats from assumed ones, and begin a practical plan for the one that matters most.' },
+  { week: 3, title: 'Quiet the Room — Part 1', desc: 'Separate facts from fear. Look clearly at what is known, what is unknown, and what is actually within your reach.' },
+  { week: 4, title: 'Quiet the Room — Part 2', desc: 'Learn to stay steady when outside voices, opinions and noise try to pull you off course. Not managing appearances — staying grounded.' },
+  { week: 5, title: 'Private Boundaries', desc: 'Look honestly at the relationships and private pressures that are costing you the most, and decide what needs to change.' },
+  { week: 6, title: 'Next Move', desc: 'Land on one practical action you can take now. Build a 90-day rhythm that holds even when things get hard again.' },
 ]
 
 export function ServicesSection() {
@@ -140,30 +140,19 @@ export function ServicesSection() {
           </div>
 
           <div className="mt-8 rounded-xl border border-line bg-paper px-5 py-4">
-            <div className="mb-3 text-xs font-semibold uppercase tracking-[0.15em] text-moss">
-              Founding-client pricing (first 3 clients per market)
-            </div>
             <div className="flex items-baseline justify-between gap-4">
-              <span className="text-sm text-ink-soft">Nigeria founding</span>
+              <span className="text-sm text-ink-soft">Nigeria</span>
               <span className="font-serif text-xl text-ink">{PRICING.six_week_sprint.NGN.founding_label}</span>
             </div>
             <div className="mt-2 flex items-baseline justify-between gap-4">
-              <span className="text-sm text-ink-soft">International founding</span>
+              <span className="text-sm text-ink-soft">International</span>
               <span className="font-serif text-xl text-ink">{PRICING.six_week_sprint.USD.founding_label}</span>
             </div>
-            <div className="my-3 border-t border-line" />
-            <div className="flex items-baseline justify-between gap-4">
-              <span className="text-sm text-ink-soft">Nigeria standard</span>
-              <span className="font-serif text-lg text-ink-soft">{PRICING.six_week_sprint.NGN.standard_label}</span>
-            </div>
-            <div className="mt-2 flex items-baseline justify-between gap-4">
-              <span className="text-sm text-ink-soft">International standard</span>
-              <span className="font-serif text-lg text-ink-soft">{PRICING.six_week_sprint.USD.standard_label}</span>
-            </div>
             <p className="mt-3 text-xs leading-[1.6] text-ink-soft">
-              60% is due before the engagement begins. The remaining 40% is due in Week 3.
-              Founding-client pricing cannot be guaranteed until your application is reviewed and
-              availability is confirmed.
+              An introductory price is available for the first few people who begin this engagement.
+              Whether that price applies to you will be confirmed after your enquiry is reviewed —
+              not before. Fees and payment timing are always discussed openly before any commitment
+              is made.
             </p>
           </div>
 
@@ -201,8 +190,8 @@ export function ServicesSection() {
               a: 'Outlast is coaching — a practical, structured engagement focused on clarity, decisions and progress. It is not therapy, psychiatry, medical care, or legal advice. If you need those, Outlast is not the right service, and I will always tell you that honestly.',
             },
             {
-              q: 'How does the founding-client price work?',
-              a: 'The first three paying clients in each market (Nigeria and international) qualify for the founding-client price. Availability is tracked in real time. No founding price is confirmed until your application has been reviewed and availability verified.',
+              q: 'How does pricing work for the 6-Week Sprint?',
+              a: 'An introductory price is available for the first few people who begin this engagement. Whether that applies to you is confirmed after your enquiry is reviewed. Fees, timing and expectations are always discussed openly before any commitment is made — there is no surprise bill.',
             },
           ].map((faq) => (
             <div key={faq.q} className="py-5">

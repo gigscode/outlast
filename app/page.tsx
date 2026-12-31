@@ -1,5 +1,4 @@
 import { AboutSection } from '@/components/about-section'
-import { EngagementSection } from '@/components/engagement-section'
 import { HeartSection } from '@/components/heart-section'
 import { Hero } from '@/components/hero'
 import { OutcomesSection } from '@/components/outcomes-section'
@@ -74,7 +73,6 @@ export default function Page() {
         <StepsSection />
         <OutcomesSection />
         <ServicesSection />
-        <EngagementSection />
         <AboutSection />
       </main>
 

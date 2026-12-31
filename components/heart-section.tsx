@@ -18,10 +18,6 @@ export function HeartSection() {
           no visible fruit, or unpalatable strain in your career, marriage, or relationships,
           louder motivation does not help.
         </p>
-        <p>
-          Outlast helps you pause without abandoning what matters, separate real facts from
-          panic, gather trusted people around you, and move forward again when you are ready.
-        </p>
       </div>
     </section>
   )

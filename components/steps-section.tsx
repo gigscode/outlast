@@ -16,8 +16,8 @@ const steps = [
   {
     number: '03',
     title: 'Quiet the Room',
-    subtitle: 'Public noise and private storms',
-    body: 'Separate facts from fear\'s story: look at actual numbers, messages, and records instead of guessing. Write down what is actually true today, and separate it from the exaggerated "always" or "never" stories panic writes when you are tired. For public noise, you can give yourself a few quieter days with the apps, and let angry replies land somewhere private first, sent only if they still need sending. For private storms like cash fear, marriage strain, or burnout, protect your rest with whatever small boundaries fit your week, and let one trusted person walk with you instead of carrying it alone.',
+    subtitle: 'Staying grounded when the outside world presses in',
+    body: 'Separate facts from fear\'s story: look at actual numbers, messages, and records instead of guessing. Write down what is actually true today, and separate it from the exaggerated "always" or "never" stories exhaustion writes when you are carrying too much. When the voices and opinions of others start pulling at you, you can choose to step back a little and let any reactive responses settle before they go anywhere. For the quieter, heavier storms — cash fear, marriage strain, burnout — protect your rest with whatever small boundaries fit your week, and let one trusted person walk with you instead of carrying it alone.',
   },
   {
     number: '04',
