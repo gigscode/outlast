@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useTransition } from 'react'
+import { Eye, EyeOff } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { useRouter } from 'next/navigation'
 
@@ -9,6 +10,7 @@ export function AdminLoginForm() {
   const [isPending, startTransition] = useTransition()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
   function handleSubmit(e: React.FormEvent) {
@@ -54,15 +56,28 @@ export function AdminLoginForm() {
         <label htmlFor="admin-password" className="block text-sm font-medium text-ink">
           Password
         </label>
-        <input
-          id="admin-password"
-          type="password"
-          autoComplete="current-password"
-          required
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          className="mt-1.5 w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink focus:border-moss focus:outline-none focus:ring-1 focus:ring-moss"
-        />
+        <div className="relative mt-1.5">
+          <input
+            id="admin-password"
+            type={showPassword ? 'text' : 'password'}
+            autoComplete="current-password"
+            required
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            className="w-full rounded-xl border border-line bg-surface px-4 py-3 pr-11 text-sm text-ink focus:border-moss focus:outline-none focus:ring-1 focus:ring-moss"
+          />
+          <button
+            type="button"
+            onClick={() => setShowPassword((v) => !v)}
+            aria-label={showPassword ? 'Hide password' : 'Show password'}
+            className="absolute inset-y-0 right-0 flex items-center px-3.5 text-ink-soft transition-colors hover:text-ink focus-visible:outline-none"
+          >
+            {showPassword
+              ? <EyeOff className="size-4" aria-hidden="true" />
+              : <Eye className="size-4" aria-hidden="true" />
+            }
+          </button>
+        </div>
       </div>
       <button
         type="submit"

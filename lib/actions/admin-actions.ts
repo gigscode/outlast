@@ -256,12 +256,15 @@ export async function updateSetting(key: string, value: unknown) {
   const supabase = await createAdminSupabaseClient()
   const { error } = await supabase
     .from('outlast_settings')
-    .upsert({
-      key,
-      value: value as never,
-      updated_by: admin.email,
-      updated_at: new Date().toISOString(),
-    })
+    .upsert(
+      {
+        key,
+        value: value as never,
+        updated_by: admin.email,
+        updated_at: new Date().toISOString(),
+      },
+      { onConflict: 'key' },
+    )
   if (error) throw new Error(error.message)
 }
 

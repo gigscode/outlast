@@ -4,9 +4,13 @@ import { SettingsForm } from '@/components/admin/settings-form'
 
 export default async function AdminSettingsPage() {
   let settings: Record<string, unknown> = {}
+  let loadError: string | null = null
+
   try {
     settings = await getSettings()
-  } catch {}
+  } catch (err: any) {
+    loadError = err.message ?? 'Could not load settings.'
+  }
 
   return (
     <AdminShell>
@@ -15,6 +19,14 @@ export default async function AdminSettingsPage() {
         <p className="mt-1 text-sm text-ink-soft">
           Business configuration. Changes take effect immediately.
         </p>
+        {loadError && (
+          <div className="mt-6 rounded-xl border border-destructive/30 bg-destructive/5 px-5 py-4 text-sm text-destructive">
+            <strong className="font-medium">Could not load settings:</strong> {loadError}
+            <p className="mt-1 text-xs opacity-80">
+              Make sure you have run the database migration in your Supabase project.
+            </p>
+          </div>
+        )}
         <div className="mt-8">
           <SettingsForm settings={settings} />
         </div>
