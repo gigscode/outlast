@@ -58,7 +58,7 @@ export default async function AdminPaymentsPage() {
                     </td>
                     <td className="py-3 pr-4 text-ink">{formatPrice(p.amount, p.currency as Currency)}</td>
                     <td className="py-3 pr-4 text-ink-soft capitalize">{p.payment_stage?.replace('_', ' ')}</td>
-                    <td className="py-3 pr-4 text-xs text-ink-soft font-mono">{p.payment_reference ?? '—'}</td>
+                    <td className="py-3 pr-4 text-xs text-ink-soft font-mono">{p.payment_reference ?? 'none'}</td>
                     <td className="py-3 pr-4">
                       <span className={`rounded-full border px-2 py-0.5 text-xs capitalize ${STATUS_COLORS[p.payment_status as PaymentStatus] ?? ''}`}>
                         {p.payment_status}

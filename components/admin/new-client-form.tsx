@@ -124,7 +124,7 @@ export function NewClientForm({ enquiry }: { enquiry: OutlastEnquiry | null }) {
 
       <div>
         <label className="block text-sm font-medium text-ink">
-          Agreed price (override — leave blank to use {formatPrice(basePrice, currency)})
+          Agreed price (override, leave blank to use {formatPrice(basePrice, currency)})
         </label>
         <input
           type="number"

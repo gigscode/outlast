@@ -5,7 +5,7 @@ import { PRICING } from '@/lib/pricing/config'
 const checkupDeliverables = [
   'Private 90-minute coaching conversation',
   'Clarity on what is actually weighing on you most',
-  'An initial Anchor statement — who you are outside of this season',
+  'An initial Anchor statement: who you are outside of this season',
   'One difficult threat named and mapped honestly',
   'A practical recommendation for protecting your energy and peace',
   'A written one-page summary of the session',
@@ -15,8 +15,8 @@ const checkupDeliverables = [
 const sprintWeeks = [
   { week: 1, title: 'Anchor', desc: 'Build your Anchor statement. Understand who you are, what you value, and what is actually happening beneath the noise.' },
   { week: 2, title: 'Threat Check', desc: 'Name the difficult thing honestly. Separate real threats from assumed ones, and begin a practical plan for the one that matters most.' },
-  { week: 3, title: 'Quiet the Room — Part 1', desc: 'Separate facts from fear. Look clearly at what is known, what is unknown, and what is actually within your reach.' },
-  { week: 4, title: 'Quiet the Room — Part 2', desc: 'Learn to stay steady when outside voices, opinions and noise try to pull you off course. Not managing appearances — staying grounded.' },
+  { week: 3, title: 'Quiet the Room, Part 1', desc: 'Separate facts from fear. Look clearly at what is known, what is unknown, and what is actually within your reach.' },
+  { week: 4, title: 'Quiet the Room, Part 2', desc: 'Learn to stay steady when outside voices, opinions and noise try to pull you off course. Not managing appearances. Just staying grounded.' },
   { week: 5, title: 'Private Boundaries', desc: 'Look honestly at the relationships and private pressures that are costing you the most, and decide what needs to change.' },
   { week: 6, title: 'Next Move', desc: 'Land on one practical action you can take now. Build a 90-day rhythm that holds even when things get hard again.' },
 ]
@@ -49,13 +49,8 @@ export function ServicesSection() {
             practical next step.
           </p>
 
-          <p className="mt-4 text-base leading-[1.75] text-ink-soft">
-            This is a standalone paid service. It is not a free consultation, and it is not a sales
-            pitch for anything else. What you receive is complete in itself.
-          </p>
-
           <div className="mt-6">
-            <p className="text-sm font-medium text-ink">What you receive</p>
+            <p className="text-sm font-medium text-ink">What the session covers</p>
             <ul className="mt-3 space-y-2">
               {checkupDeliverables.map((item) => (
                 <li key={item} className="flex items-start gap-2.5 text-sm leading-[1.6] text-ink-soft">
@@ -76,8 +71,7 @@ export function ServicesSection() {
               <span className="font-serif text-xl text-ink">{PRICING.checkup_call.USD.label}</span>
             </div>
             <p className="mt-3 text-xs leading-[1.6] text-ink-soft">
-              Full payment is required before the session is confirmed. Payment instructions are
-              provided after your enquiry is reviewed.
+              Pricing and next steps are discussed personally after your enquiry is reviewed.
             </p>
           </div>
 
@@ -113,13 +107,13 @@ export function ServicesSection() {
 
           <p className="mt-5 text-base leading-[1.75] text-ink-soft">
             Six weeks of private 1-on-1 coaching that moves through all four Outlast stages
-            systematically. Weekly sessions combined with reasonable daytime check-ins — not
-            24/7 on-call, but steady and consistent.
+            together. Weekly sessions and steady daytime check-ins, present and consistent
+            without consuming your whole day.
           </p>
 
           <p className="mt-4 text-base leading-[1.75] text-ink-soft">
-            This is a deeper engagement for people who are ready to do the work. It is not an
-            automatic follow-on from the Checkup Call — it is a separate application.
+            The Checkup Call and the Sprint are two separate engagements. Either can be the
+            right starting point depending on where you are.
           </p>
 
           <div className="mt-6">
@@ -149,10 +143,7 @@ export function ServicesSection() {
               <span className="font-serif text-xl text-ink">{PRICING.six_week_sprint.USD.founding_label}</span>
             </div>
             <p className="mt-3 text-xs leading-[1.6] text-ink-soft">
-              An introductory price is available for the first few people who begin this engagement.
-              Whether that price applies to you will be confirmed after your enquiry is reviewed —
-              not before. Fees and payment timing are always discussed openly before any commitment
-              is made.
+              Pricing and next steps are discussed personally after your enquiry is reviewed.
             </p>
           </div>
 
@@ -174,24 +165,20 @@ export function ServicesSection() {
         <div className="mt-6 divide-y divide-line">
           {[
             {
-              q: 'Do I need the Checkup Call before applying for the Sprint?',
-              a: 'No. The Checkup Call is a standalone service. You can apply for the Sprint directly. If you have already completed a Checkup Call, its fee will be credited toward the Sprint when you apply within seven days.',
-            },
-            {
-              q: 'Is there a money-back guarantee?',
-              a: 'Fees and expectations are discussed and agreed before any payment is made. Refund terms will be explained clearly before you pay anything.',
+              q: 'Do I need the Checkup Call before the 6-Week Sprint?',
+              a: 'No. Both are separate engagements and either can be where you begin. If you have already had a Checkup Call, that conversation naturally informs how the Sprint unfolds, but it is not a prerequisite.',
             },
             {
               q: 'Can I work with Olajide if I live outside Nigeria?',
-              a: 'Yes. Outlast works with clients internationally. Sessions are conducted privately, and scheduling accounts for different time zones.',
+              a: 'Yes. Outlast works with people internationally. Sessions are conducted privately, and scheduling is handled around your time zone.',
             },
             {
               q: 'What is the difference between coaching and therapy?',
-              a: 'Outlast is coaching — a practical, structured engagement focused on clarity, decisions and progress. It is not therapy, psychiatry, medical care, or legal advice. If you need those, Outlast is not the right service, and I will always tell you that honestly.',
+              a: 'Outlast is coaching: a practical, grounded engagement focused on clarity, honest thinking and moving forward. It is not therapy, psychiatry, medical care, or legal advice. If you need those, Outlast is not the right fit, and that will always be said honestly.',
             },
             {
-              q: 'How does pricing work for the 6-Week Sprint?',
-              a: 'An introductory price is available for the first few people who begin this engagement. Whether that applies to you is confirmed after your enquiry is reviewed. Fees, timing and expectations are always discussed openly before any commitment is made — there is no surprise bill.',
+              q: 'How does pricing work?',
+              a: 'Pricing is discussed personally after your enquiry is reviewed. There are no hidden charges, and nothing is agreed without a clear conversation first.',
             },
           ].map((faq) => (
             <div key={faq.q} className="py-5">

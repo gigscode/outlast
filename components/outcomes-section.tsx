@@ -2,10 +2,10 @@ import { Check } from 'lucide-react'
 import { ChapterHeader } from '@/components/chapter-header'
 
 const outcomes = [
-  'A clearer sense of who you are outside of this season — something to hold onto when things feel uncertain.',
+  'A clearer sense of who you are outside of this season, something to hold onto when things feel uncertain.',
   'A more honest picture of what is actually happening, separate from the fear and noise around it.',
   'At least one difficult thing named, faced, and given a practical shape instead of left to grow in the dark.',
-  'A steadier rhythm for the days ahead — not a perfect plan, but a real one you can actually follow.',
+  'A steadier rhythm for the days ahead. Not a perfect plan, but a real one you can actually follow.',
 ]
 
 export function OutcomesSection() {

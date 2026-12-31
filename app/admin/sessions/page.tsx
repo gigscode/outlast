@@ -47,7 +47,7 @@ export default async function AdminSessionsPage() {
                   {items.map((s) => (
                     <div key={s.id} className="flex items-center justify-between py-3 text-sm">
                       <div>
-                        <p className="font-medium text-ink">{s.outlast_clients?.full_name ?? '—'}</p>
+                        <p className="font-medium text-ink">{s.outlast_clients?.full_name ?? 'unknown'}</p>
                         <p className="text-xs text-ink-soft">{s.session_title}</p>
                         {s.scheduled_at && (
                           <p className="text-xs text-ink-soft">

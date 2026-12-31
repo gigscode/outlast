@@ -66,7 +66,7 @@ export function EnquiryForm() {
             Outlast, you will receive a personal response with the next step.
           </p>
           <p className="mt-4 text-base leading-[1.75] text-ink-soft">
-            Please do not send a follow-up message straight away — every enquiry is read
+            Please do not send a follow-up message straight away. Every enquiry is read
             carefully, and you will hear back.
           </p>
         </div>
@@ -217,7 +217,7 @@ export function EnquiryForm() {
       {/* Optional open text */}
       <fieldset className="space-y-5">
         <p className="text-sm text-ink-soft">
-          The next three fields are optional. Share only what feels comfortable — there is no need
+          The next three fields are optional. Share only what feels comfortable. There is no need
           to disclose anything you are not ready to share.
         </p>
 
