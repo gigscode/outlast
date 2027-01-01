@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Instrument_Sans, Newsreader } from 'next/font/google'
+import { TrackEvents } from '@/components/track-events'
 import './globals.css'
 
 const instrumentSans = Instrument_Sans({
@@ -65,6 +66,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${instrumentSans.variable} ${newsreader.variable} bg-paper`}>
       <body className="antialiased">
+        <TrackEvents />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

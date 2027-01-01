@@ -1,7 +1,6 @@
 import { AboutSection } from '@/components/about-section'
-import { HeartSection } from '@/components/heart-section'
 import { Hero } from '@/components/hero'
-import { OutcomesSection } from '@/components/outcomes-section'
+import { RecognitionSection } from '@/components/recognition-section'
 import { ServicesSection } from '@/components/services-section'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
@@ -15,7 +14,7 @@ const structuredData = {
       '@type': 'Person',
       '@id': `${PORTFOLIO_URL}/#person`,
       name: 'Olajide Igbalaye',
-      jobTitle: 'Coach, counselor, and product builder',
+      jobTitle: 'Private coach and counsellor',
       url: PORTFOLIO_URL,
       sameAs: [LINKEDIN_URL, PORTFOLIO_URL],
     },
@@ -23,9 +22,9 @@ const structuredData = {
       '@type': 'Service',
       '@id': `${PORTFOLIO_URL}/#outlast`,
       name: 'Outlast',
-      serviceType: 'Personal and leadership coaching',
+      serviceType: 'Private coaching',
       description:
-        'A calm, practical four-step coaching framework for founders, leaders, and private clients navigating heavy seasons.',
+        'Structured private coaching for people carrying difficult responsibilities, facing uncertainty and trying to work out their next move.',
       provider: { '@id': `${PORTFOLIO_URL}/#person` },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
@@ -35,18 +34,18 @@ const structuredData = {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: '90-Minute Checkup Call',
+              name: 'Outlast Checkup Call',
               description:
-                'One focused private session to separate facts from panic and map out the immediate next move.',
+                'One private 90-minute session to understand what is happening, separate facts from fear and leave with a considered next step.',
             },
           },
           {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: '6-Week 1-on-1 Outlast Sprint',
+              name: 'Six-Week Outlast Private Sprint',
               description:
-                'Weekly private calls and reasonable daytime check-ins to build an Anchor statement, a 30-day threat plan, and a 90-day habit rhythm.',
+                'Six weeks of private 1-on-1 coaching working through all four Outlast stages with weekly sessions, check-ins and written summaries.',
             },
           },
         ],
@@ -69,9 +68,8 @@ export default function Page() {
 
       <main id="main">
         <Hero />
-        <HeartSection />
+        <RecognitionSection />
         <StepsSection />
-        <OutcomesSection />
         <ServicesSection />
         <AboutSection />
       </main>

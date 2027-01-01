@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { ArrowRight } from 'lucide-react'
 
 export function AboutSection() {
   return (
@@ -11,21 +12,31 @@ export function AboutSection() {
           </p>
 
           <h2 className="mt-6 max-w-2xl text-balance font-serif text-[2rem] leading-[1.14] tracking-[-0.015em] text-paper sm:text-4xl lg:text-[2.8rem]">
-            Built from 15 years of <em className="italic">fixing broken systems</em> and{' '}
-            <span className="whitespace-nowrap">10+ years</span> of{' '}
-            <em className="italic">walking with people</em>.
+            Fifteen years building under pressure. Ten years sitting with people through it.
           </h2>
 
           <p className="mt-6 max-w-[38rem] text-pretty text-[17px] leading-[1.75] text-paper/70 sm:mt-7 sm:text-lg">
-            I am Olajide Igbalaye. Over 15 years of building more than 100 tech products taught me
-            how to spot what is broken under pressure and fix it step by step. Over ten years as a
-            pastor, counselor, and life coach taught me how to sit with people through shame,
-            stress, painful patterns, and heavy seasons without rushing them.
+            I am Olajide Igbalaye. I have spent fifteen years building and fixing technology
+            products, which taught me how to think clearly about problems under pressure and
+            find what actually needs attention. Over ten years as a pastor, counsellor and
+            life coach, I learned how to sit with people through difficult seasons without
+            rushing them toward easy answers.
           </p>
 
           <p className="mt-5 font-serif text-xl italic text-paper sm:text-2xl">
-            Outlast brings both worlds together.
+            Outlast brings both together.
           </p>
+
+          <div className="mt-8">
+            <a
+              href="/enquire?service=checkup_call"
+              className="inline-flex items-center gap-2 text-sm font-medium text-moss-light underline decoration-moss-light/40 underline-offset-[5px] transition-colors hover:text-paper hover:decoration-paper/40"
+              data-track="checkup-cta-about"
+            >
+              Enquire about a Checkup Call
+              <ArrowRight className="size-3.5 shrink-0" aria-hidden="true" />
+            </a>
+          </div>
         </div>
 
         <div className="lg:col-span-5">

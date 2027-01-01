@@ -1,60 +1,54 @@
-import { ChapterHeader } from '@/components/chapter-header'
-
 const steps = [
   {
     number: '01',
     title: 'Anchor',
-    subtitle: 'Your worth is not tied to the numbers',
-    body: 'Written before a crisis when possible, an Anchor statement puts on paper who you are and what stays true about your work even in a terrible month, so a slow season never has to make you question your value.',
+    body: 'Understand your present situation and what actually matters. Establish what is true about who you are, separate from the pressure of the moment.',
   },
   {
     number: '02',
     title: 'Threat Check',
-    subtitle: 'The thing you have been avoiding, gently named',
-    body: 'When you feel able, you can name the three things scaring you most, sit gently with the hardest one, and get clearer on roughly what it could cost, what the next 30 days could hold, and what stays safe.',
+    body: 'Examine the difficult situation honestly. Identify what genuinely needs attention and what is assumption, fear or noise.',
   },
   {
     number: '03',
     title: 'Quiet the Room',
-    subtitle: 'Staying grounded when the outside world presses in',
-    body: 'Separate facts from fear\'s story: look at actual numbers, messages, and records instead of guessing. Write down what is actually true today, and separate it from the exaggerated "always" or "never" stories exhaustion writes when you are carrying too much. When the voices and opinions of others start pulling at you, you can choose to step back a little and let any reactive responses settle before they go anywhere. For the quieter, heavier storms, like cash fear, marriage strain, or burnout, protect your rest with whatever small boundaries fit your week, and let one trusted person walk with you instead of carrying it alone.',
+    body: 'Separate facts, fears, assumptions and unknowns. Get clearer on what you actually know, what you do not, and what is within your reach.',
   },
   {
     number: '04',
     title: 'Next Move',
-    subtitle: 'Moving again, gently',
-    body: 'Once the loudest noise settles, you can check in with the people who matter most, steady your team or partner, and choose one small task you can finish within 24 hours that nobody can block or delay.',
+    body: 'Identify one practical, considered action. Not a complete solution, but a clear step you can take from where you are now.',
   },
 ]
 
 export function StepsSection() {
   return (
     <section id="steps" className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
-      <ChapterHeader index="02" label="The Four Steps in Plain English" />
+      <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-moss sm:text-xs">
+        The Outlast approach
+      </p>
 
-      <ol className="mt-9 grid gap-4 sm:mt-11 sm:gap-5 md:grid-cols-2">
+      <h2 className="mt-5 max-w-2xl text-balance font-serif text-[1.9rem] leading-[1.12] tracking-[-0.015em] text-ink sm:text-[2.4rem]">
+        A structured way to think through what is happening and what to do next.
+      </h2>
+
+      <ol className="mt-10 grid gap-4 sm:mt-12 sm:gap-5 md:grid-cols-2 lg:grid-cols-4">
         {steps.map((step) => (
           <li
             key={step.number}
-            className="flex h-full flex-col rounded-2xl border border-line bg-surface p-6 sm:p-8"
+            className="flex flex-col rounded-2xl border border-line bg-surface p-6"
           >
-            <div className="flex items-center gap-3">
-              <span
-                aria-hidden="true"
-                className="text-xs font-semibold uppercase tabular-nums tracking-[0.18em] text-moss"
-              >
-                {step.number}
-              </span>
-              <span className="h-px flex-1 bg-line" aria-hidden="true" />
-            </div>
+            <span
+              aria-hidden="true"
+              className="text-xs font-semibold uppercase tabular-nums tracking-[0.18em] text-moss"
+            >
+              {step.number}
+            </span>
 
-            <h3 className="mt-5 font-serif text-[1.7rem] leading-tight tracking-[-0.01em] text-ink sm:mt-6 sm:text-[1.9rem]">
+            <h3 className="mt-4 font-serif text-[1.4rem] leading-tight tracking-[-0.01em] text-ink">
               {step.title}
             </h3>
-            <p className="mt-1.5 font-serif text-[1.08rem] italic leading-snug text-ink-soft">
-              {step.subtitle}
-            </p>
-            <p className="mt-5 text-base leading-[1.7] text-ink-soft">{step.body}</p>
+            <p className="mt-3 text-sm leading-[1.7] text-ink-soft">{step.body}</p>
           </li>
         ))}
       </ol>

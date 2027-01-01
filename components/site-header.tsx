@@ -1,12 +1,11 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Menu, MessageCircle, X } from 'lucide-react'
-import { WHATSAPP_CHECKUP } from '@/lib/links'
+import { ArrowRight, Menu, X } from 'lucide-react'
 
 const navLinks = [
-  { label: 'The 4 Steps', href: '/#steps' },
-  { label: 'Services', href: '/#services' },
+  { label: 'The Approach', href: '/#steps' },
+  { label: 'Checkup Call', href: '/#services' },
   { label: 'About', href: '/#about' },
   { label: 'Enquire', href: '/enquire' },
 ]
@@ -65,13 +64,12 @@ export function SiteHeader() {
 
         <div className="flex shrink-0 items-center gap-2">
           <a
-            href={WHATSAPP_CHECKUP}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/enquire?service=checkup_call"
             className="inline-flex h-9 items-center justify-center rounded-full bg-ink px-3.5 text-[13px] font-medium text-paper transition-colors hover:bg-moss focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-paper sm:h-10 sm:px-5 sm:text-sm"
+            data-track="checkup-cta-header"
           >
-            <span className="sm:hidden">Ask about a call</span>
-            <span className="hidden sm:inline">Ask about a Checkup Call</span>
+            <span className="sm:hidden">Enquire</span>
+            <span className="hidden sm:inline">Enquire about a Checkup Call</span>
           </a>
 
           <button
@@ -80,9 +78,12 @@ export function SiteHeader() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? 'Close menu' : 'Open menu'}
-            onClick={() => setOpen((value) => !value)}
+            onClick={() => setOpen((v) => !v)}
           >
-            {open ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
+            {open
+              ? <X className="size-5" aria-hidden="true" />
+              : <Menu className="size-5" aria-hidden="true" />
+            }
           </button>
         </div>
       </div>
@@ -105,14 +106,13 @@ export function SiteHeader() {
             ))}
           </nav>
           <a
-            href={WHATSAPP_CHECKUP}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/enquire?service=checkup_call"
             onClick={() => setOpen(false)}
             className="mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-ink px-5 py-3.5 text-sm font-medium text-paper transition-colors hover:bg-moss"
+            data-track="checkup-cta-mobile-menu"
           >
-            <MessageCircle className="size-[18px]" aria-hidden="true" />
-            Ask about a Checkup Call
+            Enquire about a Checkup Call
+            <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
           </a>
         </div>
       )}

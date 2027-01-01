@@ -1,10 +1,19 @@
 'use client'
 
-import { useState, useTransition } from 'react'
+import { useState, useTransition, useRef } from 'react'
 import { submitEnquiry } from '@/lib/actions/submit-enquiry'
 import { PRICING } from '@/lib/pricing/config'
 
 type FieldErrors = Record<string, string[]>
+
+function trackEvent(name: string, props?: Record<string, string>) {
+  if (typeof window === 'undefined') return
+  if (typeof (window as any).gtag === 'function') {
+    ;(window as any).gtag('event', name, props)
+  } else if (process.env.NODE_ENV !== 'production') {
+    console.debug('[track]', name, props)
+  }
+}
 
 const COUNTRIES = [
   'Nigeria', 'United States', 'United Kingdom', 'Canada', 'Australia', 'Germany',
@@ -16,6 +25,7 @@ export function EnquiryForm() {
   const [submitted, setSubmitted] = useState(false)
   const [serverError, setServerError] = useState<string | null>(null)
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({})
+  const hasTrackedStart = useRef(false)
 
   const [form, setForm] = useState({
     full_name: '',
@@ -33,6 +43,12 @@ export function EnquiryForm() {
   function update(field: string, value: string | boolean) {
     setForm((prev) => ({ ...prev, [field]: value }))
     if (fieldErrors[field]) setFieldErrors((prev) => ({ ...prev, [field]: [] }))
+    // Fire enquiry_started once on first interaction
+    if (!hasTrackedStart.current) {
+      hasTrackedStart.current = true
+      const service = field === 'interested_service' ? String(value) : form.interested_service
+      trackEvent(service === 'six_week_sprint' ? 'sprint_enquiry_started' : 'checkup_enquiry_started')
+    }
   }
 
   function handleSubmit(e: React.FormEvent) {
@@ -44,6 +60,7 @@ export function EnquiryForm() {
       const result = await submitEnquiry(form)
       if (result.success) {
         setSubmitted(true)
+        trackEvent(form.interested_service === 'six_week_sprint' ? 'sprint_enquiry_completed' : 'checkup_enquiry_completed')
       } else {
         setServerError(result.error)
         if (result.fieldErrors) setFieldErrors(result.fieldErrors)
